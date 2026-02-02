@@ -81,7 +81,7 @@ const MissionStatus = ({ onClose }) => {
                             </div>
                             <div className="flex justify-between">
                                 <span className="opacity-50">GLOBAL TEMP AVG</span>
-                                <span className="font-bold">14.9°C <span className="text-red-400">(+1.1°C)</span></span>
+                                <span className="font-bold">14.9°C <span className="text-red-400">(+{Math.max(1.1, (1.1 + ((new Date().getFullYear() - 2024) * 0.02))).toFixed(1)}°C)</span></span>
                             </div>
                             
                             {/* Mock Chart Visualization */}

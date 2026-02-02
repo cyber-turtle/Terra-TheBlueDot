@@ -92,7 +92,7 @@ const App = () => {
                              <a href="#" className="hover:text-white transition-colors">TERMS OF SERVICE</a>
                          </div>
                          <div className="text-right">
-                             © 2024 TERRA INITIATIVE. ALL SYSTEMS NOMINAL.
+                             © {new Date().getFullYear()} TERRA INITIATIVE. ALL SYSTEMS NOMINAL.
                          </div>
                     </div>
                 </div>

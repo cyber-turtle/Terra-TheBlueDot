@@ -2,7 +2,7 @@
 const Navigation = ({ onMissionClick }) => (
     <nav className="fixed top-0 left-0 w-full z-50 px-8 py-6 flex justify-between items-center mix-blend-difference text-white">
         <div className="flex items-center gap-2">
-            <img src="/favicon.png" alt="Terra Logo" className="w-8 h-8" />
+            <img src={`${import.meta.env.BASE_URL}favicon.png`} alt="Terra Logo" className="w-8 h-8" />
             <span className="font-bold tracking-widest text-sm font-sans">TERRA</span>
         </div>
         <div className="hidden md:flex gap-8 text-xs font-mono uppercase tracking-widest opacity-70">

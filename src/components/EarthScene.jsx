@@ -66,9 +66,10 @@ const EarthScene = ({ onProgress }) => {
             };
 
             const textureLoader = new THREE.TextureLoader(manager);
-            const earthMap = textureLoader.load('/assets/earth-blue-marble.jpg');
-            const bumpMap = textureLoader.load('/assets/earth-topology.png');
-            const cloudMap = textureLoader.load('/assets/earth-clouds.png');
+            const baseUrl = import.meta.env.BASE_URL;
+            const earthMap = textureLoader.load(`${baseUrl}assets/earth-blue-marble.jpg`);
+            const bumpMap = textureLoader.load(`${baseUrl}assets/earth-topology.png`);
+            const cloudMap = textureLoader.load(`${baseUrl}assets/earth-clouds.png`);
             
             const earthGeometry = new THREE.SphereGeometry(1.5, 64, 64);
             const earthMaterial = new THREE.MeshPhongMaterial({

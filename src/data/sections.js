@@ -1,3 +1,8 @@
+const currentYear = new Date().getFullYear();
+const yearsSince2024 = currentYear - 2024;
+const co2Level = Math.round(422 + (yearsSince2024 * 2.5));
+const population = (8.1 + (yearsSince2024 * 0.073)).toFixed(1);
+
 export const sections = [
     {
         id: 1,
@@ -71,7 +76,7 @@ export const sections = [
         subtitle: "IMPACT",
         content: "Humanity has become a geological force. Our lights trace the outlines of civilization, visible even from the silence of space.",
         details: "We have entered a new proposed geological epoch where human activity is the dominant influence on climate and the environment. Urbanization, agriculture, and industrialization have permanently altered the stratigraphic record.",
-        stats: { "Population": "8 Billion", "Urbanized": "56%", "CO2 Levels": "420 ppm" },
+        stats: { "Population": `${population} Billion`, "Urbanized": "56%", "CO2 Levels": `${co2Level} ppm` },
         align: "center",
         cameraPos: { x: 0, y: 0, z: 6.5 },
         targetRot: { x: 0, y: 9.0, z: 0 }
